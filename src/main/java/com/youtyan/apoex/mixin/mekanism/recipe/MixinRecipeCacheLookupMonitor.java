@@ -66,7 +66,7 @@ public class MixinRecipeCacheLookupMonitor<RECIPE extends MekanismRecipe> {
             } catch (Exception ignored) {
             } finally {
                 if (setContext) {
-                    ApoExContext.MEKANISM_TILE.remove();
+                    ApoExContext.MEKANISM_TILE.set(null);
                 }
             }
         }

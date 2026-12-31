@@ -367,7 +367,7 @@ public abstract class MixinTileEntityMekanism implements IApoExMekanism, IApoExG
                     ci.cancel();
                 } finally {
                     mekTile.setApoExTicking(false);
-                    ApoExContext.MEKANISM_TILE.remove();
+                    ApoExContext.MEKANISM_TILE.set(null);
                 }
             }
         }
@@ -378,6 +378,6 @@ public abstract class MixinTileEntityMekanism implements IApoExMekanism, IApoExG
         if (tile instanceof IApoExMekanism mekTile && mekTile.isApoExTicking()) {
             return;
         }
-        ApoExContext.MEKANISM_TILE.remove();
+        ApoExContext.MEKANISM_TILE.set(null);
     }
 }
